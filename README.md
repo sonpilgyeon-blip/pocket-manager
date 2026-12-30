@@ -2,6 +2,8 @@
 
 결제 문자와 은행·카드 앱 알림을 읽어 **지출·입금·수입을 자동으로 정리**하고, 구독·할 일·결제 요청까지 AI 비서와 대화로 관리하는 안드로이드 앱입니다. 서버 없이 모든 기록이 휴대폰 안에만 저장됩니다.
 
+[![첫선 Verified Debut](https://cheotseon.com/expo/verified/entry-my4qe1af-rl8fi.svg)](https://cheotseon.com/expo/cert/CS-R1-E1202)
+
 | 홈 | 지출 | 구독 | 할 일 | AI 비서 |
 |---|---|---|---|---|
 | ![홈](design/screens-v2/v2-01-home.jpg) | ![지출](design/screens-v2/v2-02-spend.jpg) | ![구독](design/screens-v2/v2-03-subscriptions.jpg) | ![할 일](design/screens-v2/v2-04-todo.jpg) | ![AI 비서](design/screens-v2/v2-05-ai.jpg) |
